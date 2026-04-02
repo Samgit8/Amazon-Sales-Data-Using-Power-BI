@@ -9,7 +9,8 @@ It provides insights into sales performance, profit trends, and category-level a
 
 ## 📸 Dashboard Preview
 
-![Dashboard](Screenshot-2026-04-02-161004.png)
+![Dashboard]
+<img width="1289" height="718" alt="image" src="https://github.com/user-attachments/assets/4279197e-46c4-4293-bc50-b6d8201b6339" />
 
 ---
 
